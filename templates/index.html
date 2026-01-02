@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lung Cancer Prediction</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="box">
+    <h1>Lung Cancer Prediction</h1>
+
+    <form action="/predict" method="post">
+        <input name="gender" placeholder="Gender (0 Female / 1 Male)" required>
+        <input name="age" placeholder="Age" required>
+        <input name="smoking" placeholder="Smoking (0/1)" required>
+        <input name="yellow_fingers" placeholder="Yellow Fingers (0/1)" required>
+        <input name="anxiety" placeholder="Anxiety (0/1)" required>
+        <input name="peer_pressure" placeholder="Peer Pressure (0/1)" required>
+        <input name="chronic_disease" placeholder="Chronic Disease (0/1)" required>
+        <input name="fatigue" placeholder="Fatigue (0/1)" required>
+        <input name="allergy" placeholder="Allergy (0/1)" required>
+        <input name="wheezing" placeholder="Wheezing (0/1)" required>
+        <input name="alcohol" placeholder="Alcohol (0/1)" required>
+        <input name="coughing" placeholder="Coughing (0/1)" required>
+        <input name="shortness_breath" placeholder="Short Breath (0/1)" required>
+        <input name="swallowing" placeholder="Swallowing (0/1)" required>
+        <input name="chest_pain" placeholder="Chest Pain (0/1)" required>
+
+        <button type="submit">Predict</button>
+    </form>
+</div>
+</body>
+</html>
